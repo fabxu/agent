@@ -1,0 +1,26 @@
+task_execute_type: shell
+idle_worker_num: 1
+cluster: sh-01
+aws:
+  endpoint_url:
+  bucket:
+  access_key:
+  secret_key:
+
+sqldb:
+  dbtype: mysql
+  username:
+  password:
+  protocol: tcp
+  addr:
+  dbname:
+  param: parseTime=true
+  verbose: true
+  create_db: true
+
+redis:
+  type: single
+  single:
+    addr:
+    password:
+    db: 0
